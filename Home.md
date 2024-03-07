@@ -1,4 +1,3 @@
-Welcome to the fill-out-filter wiki!
 ## Fill-Out-Filter (https://fill-out-filter.onrender.com/)
 
 #### Specifications
